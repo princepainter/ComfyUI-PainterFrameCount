@@ -16,7 +16,4 @@ Input: 122 → Output: 125
 Input: 124 → Output: 125  
 Input: 125 → Output: 125
 
-## Installation
-1. Place `PainterFrameMath.py` and `__init__.py` in `ComfyUI/custom_nodes/ComfyUI-PainterFrameMath/`
-2. Restart ComfyUI
-3. Find node in `Prince` category
+
