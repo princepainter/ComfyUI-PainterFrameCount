@@ -1,6 +1,6 @@
 **README.md**
 
-# ComfyUI-PainterFrameMath
+# ComfyUI-PainterFrameCount
 
 Aligns any input frame number to the nearest 4N+1 format (e.g., 120→121, 122→125), ensuring compatibility with video generation models that require specific frame count constraints.
 
